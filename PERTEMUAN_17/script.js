@@ -1,6 +1,6 @@
 const judul = document.getElementById("judul");
 
-judul.innerHTML = "di ubah";
+judul.innerHTML = "di ubah menggunakan java script";
 judul.style.backgroundColor = "black";
 judul.style.color = "green";
 judul.style.fontFamily = "times new roman";
